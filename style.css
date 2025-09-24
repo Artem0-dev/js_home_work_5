@@ -1,0 +1,15 @@
+.buttons {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20vh;
+  gap: 20vw;
+}
+
+.products {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20vh;
+  gap: 20vw;
+}
